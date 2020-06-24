@@ -1,3 +1,5 @@
+# Procedure for generating, signing, deploying and renewing the certificates used in the devices
+
 **STEP 01** - Download the `generateDeviceCerts.sh` script. This responsible for generating the private and the CSR to be used for signing. To do this, access the following link:
 
 [link](https://)
