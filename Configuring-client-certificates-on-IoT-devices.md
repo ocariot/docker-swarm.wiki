@@ -2,7 +2,7 @@
 
 **STEP 01** - Download the `generateDeviceCerts.sh` script. This responsible for generating the private and the CSR to be used for signing. To do this, access the following link:
 
-[link](https://)
+[generateDeviceCerts.sh](https://github.com/ocariot/docker-swarm/blob/master/util/generateDeviceCerts.sh)
  
 **STEP 02** - Run the `generateDeviceCerts.sh` script. It is possible to generate the private key and .csr by calling the script without passing any parameters. In this case, the files private.key (private key) and request.csr (public key that will be signed) will be generated in the script execution directory, in addition, the csr will be displayed on the console in a format commonly used by clients with UI. The following is an example of using the script in the situation described:
 
