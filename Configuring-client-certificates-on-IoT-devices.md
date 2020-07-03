@@ -4,7 +4,7 @@
 
 [generateDeviceCerts.sh](https://github.com/ocariot/docker-swarm/blob/master/util/generateDeviceCerts.sh)
  
-**STEP 02** - Run the `generateDeviceCerts.sh` script. It is possible to generate the private key and .csr by calling the script without passing any parameters. In this case, the files private.key (private key) and request.csr (public key that will be signed) will be generated in the script execution directory, in addition, the csr will be displayed on the console in a format commonly used by clients with UI. The following is an example of using the script in the situation described:
+**STEP 02** - Run the `generateDeviceCerts.sh` script. It is possible to generate the private key and .csr by calling the script without passing any parameters. In this case, the files `private.key` (private key) and `request.csr` (public key that will be signed) will be generated in the script execution directory, in addition, the csr will be displayed on the console in a format commonly used by clients with UI. The following is an example of using the script in the situation described:
 
 ``` 
 $ ./generateDeviceCerts.sh
@@ -45,6 +45,7 @@ The response to the request will be a JSON object that will contain the signed c
 
 ```
 POST - /v1/institutions/{institution_id}/environments
+POST - /v1/children/:child_id/weights
 ```
 > For more information on this route, consult the API documentation.
 
