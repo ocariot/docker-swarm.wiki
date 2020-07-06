@@ -45,7 +45,7 @@ The response to the request will be a JSON object that will contain the signed c
 
 ```
 POST - /v1/institutions/{institution_id}/environments
-POST - /v1/children/:child_id/weights
+POST - /v1/children/:username/weights
 ```
 > For more information on this route, consult the API documentation.
 
